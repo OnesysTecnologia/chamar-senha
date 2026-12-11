@@ -1,0 +1,50 @@
+### IntelliJ IDEA ###
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+.kotlin
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### Maven / Build ###
+target/
+
+### Compiled classes (não versionar) ###
+src/**/*.class
+
+### MySQL ZIP (binário grande, não versionar) ###
+installer/mysql/*.zip
+
+### Visual C++ Redistributable (baixado automaticamente no build) ###
+installer/prerequisites/*.exe
+
+### Certificados de assinatura de código (nunca versionar) ###
+*.pfx
+*.p12
+installer/certs/
+
+### Inno Setup output ###
+target/dist/
